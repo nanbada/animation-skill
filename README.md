@@ -8,6 +8,29 @@
 |---|---|---|
 | living-painting | 정지 그림을 살아 움직이는 영상으로 만드는 파이프라인. 키 이미지 → 장면 애니메이션 → 크로스페이드 조립 → 음악·검수. 16:9와 9:16, 루프 배경화면, 몽타주, 모프 여정 모드 포함 | [`skills/living-painting/SKILL.md`](skills/living-painting/SKILL.md) |
 
+## 예제 영상 — A Living Chinese Painting
+
+이 스킬의 제작 파이프라인으로 만든 영상 2개입니다. 강남 수향 공필화풍 장면
+8개를 장면당 5초씩 애니메이션해 1초 크로스페이드로 이었고, 비율이 바뀔 때
+레터박스로 줄이지 않고 키 이미지를 다시 생성한 사례입니다.
+자세한 제작 기록은 [사례 문서](skills/living-painting/examples/jiangnan-case-study.md)를 보세요.
+아래 파일은 저장소용 미리보기 압축본이며, 썸네일을 누르면 영상이 열립니다.
+
+### 16:9 가로 버전 (33초)
+
+[![A Living Chinese Painting 16:9](skills/living-painting/examples/media/a-living-chinese-painting-16x9.jpg)](skills/living-painting/examples/media/a-living-chinese-painting-16x9.mp4)
+
+- 미리보기: 960×540, 33초 · 원본 제작 사양: 1280×720, 33초, 30fps
+- 파일: [`a-living-chinese-painting-16x9.mp4`](skills/living-painting/examples/media/a-living-chinese-painting-16x9.mp4)
+
+### 9:16 세로 버전 (33초, 릴스)
+
+[![A Living Chinese Painting 9:16](skills/living-painting/examples/media/a-living-chinese-painting-9x16.jpg)](skills/living-painting/examples/media/a-living-chinese-painting-9x16.mp4)
+
+- 미리보기: 540×960, 33초 · 원본 제작 사양: 1080×1920, 33초, 30fps, 조용한 카페 피아노 음악
+- 파일: [`a-living-chinese-painting-9x16.mp4`](skills/living-painting/examples/media/a-living-chinese-painting-9x16.mp4)
+- 게시본: [Instagram 릴스](https://www.instagram.com/reel/DhI7glvOFmR/)
+
 ## 다른 Muse에 설치하기
 
 Muse의 커스텀 스킬 폴더에 스킬 디렉터리를 그대로 복사합니다.
@@ -89,7 +112,8 @@ skills/living-painting/
 ├── templates/
 │   └── scene-plan.md               # 프로젝트 브리프·장면 계획 양식
 └── examples/
-    └── jiangnan-case-study.md      # 16:9·9:16 제작 사례
+    ├── jiangnan-case-study.md      # 16:9·9:16 제작 사례
+    └── media/                      # 예제 영상 2개(16:9·9:16 미리보기)와 썸네일
 ```
 
 ## 원칙
